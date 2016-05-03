@@ -88,7 +88,7 @@ These tags are used to allow the player to choose either two or three options, s
 
 ## Formatting
 
-These tags are technically control codes, but they are not enclosed in chevrons like the codes above.
+These are technically control codes, but they are not enclosed in chevrons like the codes above.
 
 ## Accented Characters
 
