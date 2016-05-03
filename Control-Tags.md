@@ -1,16 +1,19 @@
 This page documents the control tags and other control characters used by the editor to represent *Ocarina of Time*'s text control codes.
 
 ## Table of Contents
-* [\<Color:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#Colorx)
-* [\<Color:x\>]()
-* [\<Color:x\>]()
-* [\<Color:x\>]()
-* [\<Color:x\>]()
-* [\<Color:x\>]()
-* [\<Color:x\>]()
-* [\<Color:x\>]()
-* [\<Color:x\>]()
-* [\<Color:x\>]()
+* [\<Color:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#colorx)
+* [\<Delay:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#delayx)
+* [\<Draw Char\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#draw-char)
+* [\<Draw Instant\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#draw-instant)
+* [\<Fade:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#fadex)
+* [\<High Score:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#high-scorex)
+* [\<Icon:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#iconx)
+* [\<Jump:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#jumpx)
+* [\<No Skip\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#no-skip)
+* [\<Pixels Right:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#pixels-rightx)
+* [\<Player\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#player)
+* [\<Sound:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#soundx)
+* [\<Two Choices\> and \<Three Choices\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#two-choices-and-three-choices)
 
 ## \<Color:x\>
 
