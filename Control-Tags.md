@@ -1,7 +1,7 @@
 This page documents the control tags and other control characters used by the editor to represent *Ocarina of Time*'s text control codes.
 
 ## Table of Contents
-* [Visible Tags](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#visible-tags)
+* [Tags](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#visible-tags)
  * [\<Color:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#colorx)
  * [\<Delay:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#delayx)
  * [\<Draw Char\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#draw-char)
@@ -15,7 +15,7 @@ This page documents the control tags and other control characters used by the ed
  * [\<Player\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#player)
  * [\<Sound:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#soundx)
  * [\<Two Choices\> and \<Three Choices\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#two-choices-and-three-choices)
-* [Hidden Tags](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#hidden-tags)
+* [Formatting](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#hidden-tags)
  * [Accented Characters](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#accented-characters)
  * [Box Break](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#box-break)
  * [Line Break](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#line-break)
