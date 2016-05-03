@@ -86,7 +86,7 @@ The \<Player\> tag will print the name of the current file in the textbox, effec
 
 These tags are used to allow the player to choose either two or three options, such as whether they want to play a minigame. These tags are only used to show the choice superficially; the results of the choice are handled by the speaker that created the textbox.
 
-## Hidden Tags
+## Formatting
 
 These tags are technically control codes, but they are not enclosed in chevrons like the codes above.
 
