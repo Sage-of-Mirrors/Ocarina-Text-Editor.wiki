@@ -32,8 +32,8 @@ The \<Color:x\> tag changes the color of the text that follows it, with x being 
 * Red
 * Green
 * Blue
-* Light Blue
-* Pink
+* Cyan
+* Magenta
 * Yellow
 * Black
 
