@@ -1,19 +1,28 @@
 This page documents the control tags and other control characters used by the editor to represent *Ocarina of Time*'s text control codes.
 
 ## Table of Contents
-* [\<Color:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#colorx)
-* [\<Delay:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#delayx)
-* [\<Draw Char\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#draw-char)
-* [\<Draw Instant\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#draw-instant)
-* [\<Fade:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#fadex)
-* [\<High Score:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#high-scorex)
-* [\<Icon:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#iconx)
-* [\<Jump:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#jumpx)
-* [\<No Skip\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#no-skip)
-* [\<Pixels Right:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#pixels-rightx)
-* [\<Player\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#player)
-* [\<Sound:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#soundx)
-* [\<Two Choices\> and \<Three Choices\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#two-choices-and-three-choices)
+* [Visible Tags](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#visible-tags)
+ * [\<Color:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#colorx)
+ * [\<Delay:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#delayx)
+ * [\<Draw Char\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#draw-char)
+ * [\<Draw Instant\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#draw-instant)
+ * [\<Fade:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#fadex)
+ * [\<High Score:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#high-scorex)
+ * [\<Icon:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#iconx)
+ * [\<Jump:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#jumpx)
+ * [\<No Skip\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#no-skip)
+ * [\<Pixels Right:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#pixels-rightx)
+ * [\<Player\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#player)
+ * [\<Sound:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#soundx)
+ * [\<Two Choices\> and \<Three Choices\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#two-choices-and-three-choices)
+* [Hidden Tags](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#hidden-tags)
+ * [Accented Characters](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#accented-characters)
+ * [Box Break](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#box-break)
+ * [Line Break](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#line-break)
+
+## Visible Tags
+
+These tags are strings enclosed in < and > chevrons.
 
 ## \<Color:x\>
 
@@ -76,3 +85,40 @@ The \<Player\> tag will print the name of the current file in the textbox, effec
 ## \<Two Choices\> and \<Three Choices\>
 
 These tags are used to allow the player to choose either two or three options, such as whether they want to play a minigame. These tags are only used to show the choice superficially; the results of the choice are handled by the speaker that created the textbox.
+
+## Hidden Tags
+
+These tags are technically control codes, but they are not enclosed in chevrons like the codes above.
+
+## Accented Characters
+
+*Ocarina of Time* does not support the normal encoding of accented characters, such as à or Ï. Instead, these are mapped to specific control codes. The text editor shows these characters as they would normally appear, while converting them back to their control code encoding upon export. A list of the characters supported by the Master Quest Debug version of *Ocarina of Time* can be found [here](http://wiki.cloudmodding.com/oot/Text_Format#Special_Characters).
+
+## Box Break
+
+Unlike later games in the *Zelda* series, *Ocarina of Time* uses a specific control code to cause text to be split between textboxes. In the editor, this split is marked as a double newline - that is, two presses of the Enter key. Texts that are displayed in two different textboxes are therefore displayed in the editor with a blank line between them.
+
+Every textbox in *Ocarina of Time* has a limit of **4 lines of text**. Here is an example of how formatting might look within the editor:
+
+````
+This is textbox 1.
+It has 2 lines of text.
+
+This is textbox 2.
+It has 4 lines of text.
+It is separated from
+textbox 1 by a blank line.
+````
+
+It is important to remember that visible control tags do not affect the actual text's location on a line.
+
+## Line Break
+
+Like box breaks, *Ocarina of Time* encodes line breaks into a specific control code. This code is represented in the editor as a single newline - that is, one press of the enter key. Using the example from above, this text
+
+````
+This is textbox 1.
+It has 2 lines of text.
+````
+
+uses one newline, which is right after the period (".") on the first line.
