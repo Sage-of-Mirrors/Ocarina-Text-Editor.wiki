@@ -15,7 +15,7 @@ This page documents the control tags and other control characters used by the ed
  * [\<Player\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#player)
  * [\<Sound:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#soundx)
  * [\<Two Choices\> and \<Three Choices\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#two-choices-and-three-choices)
-* [Formatting](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#hidden-tags)
+* [Formatting](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#formatting)
  * [Accented Characters](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#accented-characters)
  * [Box Break](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#box-break)
  * [Line Break](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#line-break)
@@ -110,7 +110,7 @@ It is separated from
 textbox 1 by a blank line.
 ````
 
-It is important to remember that visible control tags do not affect the actual text's location on a line.
+It is important to remember that control tags will not be shown in-game and thus will not affect the location or spacing of the text.
 
 ## Line Break
 
