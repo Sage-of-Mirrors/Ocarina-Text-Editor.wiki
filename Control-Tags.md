@@ -1,0 +1,1 @@
+This page documents the control tags and other control characters used by the editor to represent *Ocarina of Time*'s text control codes.
