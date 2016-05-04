@@ -103,7 +103,7 @@ Every textbox in *Ocarina of Time* has a limit of **4 lines of text**. Here is a
 ````
 This is textbox 1.
 It has 2 lines of text.
-\<New Box\>
+<New Box>
 This is textbox 2.
 It has 4 lines of text.
 It is separated from
