@@ -17,7 +17,7 @@ This page documents the control tags and other control characters used by the ed
  * [\<Two Choices\> and \<Three Choices\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#two-choices-and-three-choices)
 * [Formatting](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#formatting)
  * [Accented Characters](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#accented-characters)
- * [Box Break](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#box-break)
+ * [\<New Box\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#new-box)
  * [Line Break](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#line-break)
 
 ## Visible Tags
