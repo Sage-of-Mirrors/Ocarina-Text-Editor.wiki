@@ -56,7 +56,7 @@ For example, \<Color:Red\> will change the color of the text following it to red
 The \<Fade:x\> tag will cause the game to wait for x amount of frames before automatically closing the textbox, without player input.
 
 ## \<High Score:x\>
-\<High Score:x\> will display the high scores for certain minigames, with x being the minigame to display a high score for. Currently, x is displayed as the minigame's ID, but a key can be found [here](http://wiki.cloudmodding.com/oot/Text_Format#Highscore_Values).
+\<High Score:x\> will display the high scores for certain minigames, with x being the minigame to display a high score for. A key for all the possible minigames can be found [here](http://wiki.cloudmodding.com/oot/Text_Format#Highscore_Values).
 
 ## \<Icon:x\>
 
@@ -80,7 +80,7 @@ The \<Player\> tag will print the name of the current file in the textbox, effec
 
 ## \<Sound:x\>
 
-\<Sound:x\> will play a sound, determined by the value of x. Currently, the sound ID is displayed as a number, but a list of valid IDs can be found [here](http://wiki.cloudmodding.com/oot/Text_Format#Sound_Values).
+\<Sound:x\> will play a sound, determined by the value of x. A list of valid sounds can be found [here](http://wiki.cloudmodding.com/oot/Text_Format#Sound_Values).
 
 ## \<Two Choices\> and \<Three Choices\>
 
@@ -94,16 +94,16 @@ These are technically control codes, but they are not enclosed in chevrons like 
 
 *Ocarina of Time* does not support the normal encoding of accented characters, such as à or Ï. Instead, these are mapped to specific control codes. The text editor shows these characters as they would normally appear, while converting them back to their control code encoding upon export. A list of the characters supported by the Master Quest Debug version of *Ocarina of Time* can be found [here](http://wiki.cloudmodding.com/oot/Text_Format#Special_Characters).
 
-## Box Break
+## \<New Box\>
 
-Unlike later games in the *Zelda* series, *Ocarina of Time* uses a specific control code to cause text to be split between textboxes. In the editor, this split is marked as a double newline - that is, two presses of the Enter key. Texts that are displayed in two different textboxes are therefore displayed in the editor with a blank line between them.
+Unlike later games in the *Zelda* series, *Ocarina of Time* uses a specific control code to cause text to be split between textboxes. In the editor, this split is marked as \<New Box\>. Texts that are displayed in two different textboxes are therefore displayed in the editor with a line containing only \<New Box\> between them.
 
 Every textbox in *Ocarina of Time* has a limit of **4 lines of text**. Here is an example of how formatting might look within the editor:
 
 ````
 This is textbox 1.
 It has 2 lines of text.
-
+\<New Box\>
 This is textbox 2.
 It has 4 lines of text.
 It is separated from
