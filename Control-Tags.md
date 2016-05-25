@@ -121,7 +121,7 @@ It has 2 lines of text.
 This is textbox 2.
 It has 4 lines of text.
 It is separated from
-textbox 1 by a blank line.
+textbox 1 by a new box tag.
 ````
 
 It is important to remember that control tags will not be shown in-game and thus will not affect the location or spacing of the text.
