@@ -24,9 +24,9 @@ This page documents the control tags and other control characters used by the ed
 
 These tags are strings enclosed in < and > chevrons.
 
-## \<Color:x\>
+## Colors
 
-The \<Color:x\> tag changes the color of the text that follows it, with x being the color to change to. There are 8 pre-defined colors available:
+The color tags change the color of the text that follows it, with x being the color to change to. There are 8 pre-defined colors available:
 
 * White
 * Red
@@ -37,19 +37,28 @@ The \<Color:x\> tag changes the color of the text that follows it, with x being 
 * Yellow
 * Black
 
-For example, \<Color:Red\> will change the color of the text following it to red.
+These are represented in the editor like so:
+
+* \<W\>
+* \<R\>
+* \<G\>
+* \<B\>
+* \<C\>
+* \<M\>
+* \<Y\>
+* \<Blk\>
 
 ## \<Delay:x\>
 
 \<Delay:x\> will cause the text to stop drawing for x amount of frames. This is used to create pauses in dialog.
 
-## \<Draw Char\>
+## \<DC\>
 
-\<Draw Char\> will set the character draw type to character-by-character. That is, text drawn after this tag will be "typed" out. For example, "Link" would be rendered as "L-i-n-k" with a short delay between characters, instead of appearing instantly like "Link".
+\<DC\> will set the character draw type to character-by-character. That is, text drawn after this tag will be "typed" out. For example, "Link" would be rendered as "L-i-n-k" with a short delay between characters, instead of appearing instantly like "Link". "DC" is an abbreviation of "Draw Char."
 
-## \<Draw Instant\>
+## \<DI\>
 
-\<Draw Instant\> will set the character draw type to instant. That is, text drawn after this tag will be rendered instantly. For example, "Link" would be rendered as "Link" rather than being typed out, like "L-i-n-k".
+\<DI\> will set the character draw type to instant. That is, text drawn after this tag will be rendered instantly. For example, "Link" would be rendered as "Link" rather than being typed out, like "L-i-n-k". "DI" is an abbreviation of "Draw Instant."
 
 ## \<Fade:x\>
 
@@ -66,9 +75,9 @@ The \<Icon:x\> tag inserts an icon into the textbox at the tag's position, with 
 
 \<Jump:x\> will cause the game to load another message after the current one, with x being the ID of the message to load.
 
-## \<No Skip\>
+## \<NS\>
 
-The \<No Skip\> tag, used *only* at the start of a message, prevents the player from causing the text to be displayed instantly. That is, the player cannot continue until the entire message has been displayed.
+The \<NS\> tag, used *only* at the start of a message, prevents the player from causing the text to be displayed instantly. That is, the player cannot continue until the entire message has been displayed. "NS" is an abbreviation for "No Skip."
 
 ## \<Pixels Right:x\>
 
