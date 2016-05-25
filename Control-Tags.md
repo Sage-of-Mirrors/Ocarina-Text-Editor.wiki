@@ -13,6 +13,7 @@ This page documents the control tags and other control characters used by the ed
  * [\<NS\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#ns)
  * [\<Pixels Right:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#pixels-rightx)
  * [\<Player\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#player)
+ * [\<Shop Description\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#shop-description)
  * [\<Sound:x\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#soundx)
  * [\<Two Choices\> and \<Three Choices\>](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#two-choices-and-three-choices)
 * [Formatting](https://github.com/Sage-of-Mirrors/Ocarina-Text-Editor/wiki/Control-Tags#formatting)
@@ -86,6 +87,10 @@ The \<NS\> tag, used *only* at the start of a message, prevents the player from 
 ## \<Player\>
 
 The \<Player\> tag will print the name of the current file in the textbox, effectively printing the player's name.
+
+## \<Shop Description\>
+
+\<Shop Description\> allows the player to move the cursor on a shop menu after text has been displayed. Without it, the game will softlock once the text has been drawn.
 
 ## \<Sound:x\>
 
